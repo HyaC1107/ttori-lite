@@ -39,6 +39,10 @@ ttori-lite/
 
 ## 🚀 시작하기 (Quick Start)
 
+### 사전 설치 목록
+* 1. 옵시디언(obsidian) https://obsidian.md/download
+  2. 오르카 IDE(Orca) https://www.onorca.dev/
+
 ### 1. 저장소 클론 및 이동
 ```bash
 git clone https://github.com/HyaC1107/ttori-lite.git my-brain
