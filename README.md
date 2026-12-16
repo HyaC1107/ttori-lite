@@ -2,12 +2,30 @@
 
 한 번 설정하고 다음 대화에서 하던 일을 이어가세요. 개인 작업 폴더에 설정과 기록이 Markdown 파일로 남습니다. 폴더를 읽고 쓸 수 있는 AI 도구 하나로 시작할 수 있습니다. Obsidian은 선택 사항입니다.
 
+**[v2 ZIP 다운로드](https://github.com/HyaC1107/ttori-lite/archive/refs/heads/v2.zip)** · [v2 소스 보기](https://github.com/HyaC1107/ttori-lite/tree/v2)
+
 ## 처음 시작하기
 
-1. v2 배포본을 쓰기 가능한 폴더에 압축 해제하세요. Python 3.10 이상 또는 Python을 실행할 수 있는 uv가 필요합니다.
-2. Windows에서는 **start.cmd**를 더블클릭하세요. macOS와 Linux에서는 배포 폴더의 터미널에서 `python3 ttori.py`를 실행하세요.
-3. 호칭, 업무, 사용하는 AI, 답변 방식, 일지 작성을 선택하세요. 여러 항목은 `2,3`처럼 입력합니다. Enter는 기본값을 선택합니다.
-4. 배포 폴더 옆에 생긴 **my-ttori**를 AI 도구의 작업 폴더로 여세요. Obsidian을 쓴다면 같은 폴더를 보관함으로 여세요.
+**준비물**은 Python 3.10 이상 또는 uv와 로컬 폴더를 읽고 쓸 수 있는 AI 도구입니다. AI 도구는 미리 설치하고 로그인해 두세요. Git과 Obsidian은 선택 사항입니다.
+
+1. 위 링크에서 v2 ZIP을 내려받아 압축을 풉니다. 압축을 푼 폴더 안에서 `ttori.py`와 `start.cmd`가 함께 있는 폴더를 찾으세요.
+2. Windows에서는 **start.cmd**를 더블클릭하세요. macOS와 Linux에서는 해당 폴더에서 터미널을 열고 `python3 ttori.py`를 실행하세요. uv를 쓴다면 어느 운영체제에서든 `uv run --no-project ttori.py`로 시작할 수 있습니다.
+3. 호칭, 업무, 사용하는 AI, 답변 방식, 일지 작성을 차례로 입력하세요. 업무와 AI는 복수 선택이 가능합니다. 예를 들어 업무에서 `2,3`을 입력하면 기획과 사무를 함께 사용합니다. Enter를 누르면 대괄호 안의 기본값을 사용합니다.
+4. **설정 완료** 옆에 표시된 경로를 확인하세요. AI 도구의 ‘폴더 열기’에서 **my-ttori**를 선택하세요. Obsidian을 쓴다면 같은 폴더를 보관함으로 여세요.
+
+```text
+작업 폴더/
+├── ttori-lite-v2/     설치와 업데이트에 쓰는 배포본
+└── my-ttori/          매일 AI와 함께 열 개인 폴더
+    ├── config/user.md       호칭, 답변 방식, 업무 가이드
+    ├── memory/context.md    진행 상황과 다음 할 일
+    ├── memory/MEMORY.md     장기 기억 목록
+    ├── projects/            프로젝트별 목표와 결정
+    ├── daily/               날짜별 일지
+    └── skills/              반복해서 쓸 작업 절차
+```
+
+## 첫 작업을 저장하고 이어가기
 
 첫 대화에서 아래처럼 요청해 보세요.
 
@@ -15,7 +33,11 @@
 
 새 대화에서 “어디까지 했지?”라고 물어보세요. 기록이 남았는지는 `memory/context.md`에서 확인할 수 있습니다. 기억과 일지 작성은 AI가 규칙을 읽고 파일을 저장할 때 이뤄집니다. 백그라운드에서 실행되는 프로그램은 없습니다.
 
+다음부터는 설치 프로그램을 다시 실행할 필요가 없습니다. 같은 `my-ttori` 폴더에서 새 대화를 시작하세요. 기록이 보이지 않으면 AI가 이 폴더의 파일을 읽고 쓸 수 있는지 확인하고 “AGENTS.md와 memory/context.md를 읽고 다음 할 일을 알려 줘”라고 요청하세요.
+
 ## 내게 맞추기
+
+일지 작성은 기본적으로 **요청 시**입니다. “오늘 한 일을 일지에 정리해 줘”라고 요청한 뒤 `daily/`에서 날짜별 파일을 확인하세요. 매번 실무 작업을 마칠 때 기록하려면 `config/user.md`에 `- 일지 작성은 작업 완료 시`로 적으세요. 기록을 끄려면 `- 일지 작성은 사용 안 함`으로 바꾸세요.
 
 `config/user.md`를 열어 호칭과 답변 방식을 수정하세요. 업무를 추가하려면 해당 가이드 링크를 같은 파일에 추가하세요. 예를 들어 `- [연구](../modules/research.md)`를 한 줄 넣으면 됩니다.
 
@@ -32,7 +54,12 @@
 
 ## 업데이트와 백업
 
-새 v2 배포본에서 **start.cmd**를 다시 열고 업데이트 질문에 Y를 입력하세요. 명령으로는 `python3 ttori.py --update`를 사용합니다. 다른 경로에 설치했다면 같은 경로를 지정하세요.
+먼저 **my-ttori 전체를 백업**하세요. 최신 v2 ZIP을 새 폴더에 풀고 `ttori.py`가 있는 폴더와 기존 `my-ttori`가 나란히 있는지 확인하세요.
+
+- **Windows**에서는 새 배포본의 **start.cmd**를 열고 `Update my-ttori` 질문에 Y를 입력하세요. 설정 질문이 처음부터 나오면 창을 닫고 기존 폴더 위치를 확인하세요.
+- **터미널**에서는 새 배포본에서 `uv run --no-project ttori.py --update` 또는 `python3 ttori.py --update`를 실행하세요. 개인 폴더 위치가 다르면 아래 사용자 지정 경로 예시를 따르세요.
+
+### 무엇이 바뀌나요?
 
 - 공통 규칙 3개, 기본 업무 가이드 6개, 점검 스크립트 3개만 설치 기록과 비교해 갱신합니다. 누락된 기본 파일은 복원합니다.
 - 공통 파일에 직접 수정한 내용이 있으면 변경 전 중단합니다. 원본을 백업하고 개인 규칙은 `config/user.md` 또는 `skills/`로 옮긴 뒤 충돌한 파일을 기존 배포 버전으로 되돌리세요.
@@ -41,14 +68,33 @@
 
 **v1 사용자**는 기존 폴더를 백업한 뒤 별도 위치에 v2를 설치하세요. 기존 memory, daily, projects, skills 안의 개인 자료를 새 폴더에 복사하고 기존 규칙 중 필요한 내용만 config/user.md에 옮기세요. 기존 Git 저장소 위에서 업데이트하지 마세요.
 
-## 터미널 사용
+## Git으로 설치하기
+
+ZIP 대신 Git을 쓰는 경우 v2 브랜치를 지정하세요. 아래 명령은 uv를 사용합니다.
+
+```sh
+git clone --branch v2 https://github.com/HyaC1107/ttori-lite.git
+cd ttori-lite
+uv run --no-project ttori.py
+```
+
+이후 업데이트할 때는 같은 `ttori-lite` 폴더에서 실행하세요.
+
+```sh
+git pull --ff-only
+uv run --no-project ttori.py --update
+```
+
+## 사용자 지정 경로와 테스트
 
 배포 폴더에서 다음 중 필요한 명령을 실행하세요. 기본 경로는 배포 폴더의 형제 폴더인 my-ttori입니다. 사용자 지정 경로는 배포 폴더 밖에 두세요.
 
 ```sh
-uv run --no-project ttori.py
+# 질문을 건너뛰고 기본값으로 새 폴더 만들기
 uv run --no-project ttori.py "../내 작업" --defaults
+# 같은 폴더의 공통 파일 업데이트
 uv run --no-project ttori.py "../내 작업" --update
+# 소스 저장소에서 설치 프로그램 테스트
 uv run --no-project python -m unittest discover -s tests -v
 ```
 
