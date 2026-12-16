@@ -1,82 +1,59 @@
-# 🧠 ttori-lite
+# ttori-lite v2 · 내 일을 기억하는 또리
 
-> **1인 개발자 + 단일 AI 에이전트 + 옵시디언(Obsidian)** 환경을 위한 초경량 지식 관리 & 가동 하네스 (Lightweight AI Agent Harness)
+한 번 설정하고 다음 대화에서 하던 일을 이어가세요. 개인 작업 폴더에 설정과 기록이 Markdown 파일로 남습니다. 폴더를 읽고 쓸 수 있는 AI 도구 하나로 시작할 수 있습니다. Obsidian은 선택 사항입니다.
 
-`ttori-lite`는 멀티에이전트 오케스트레이션 시스템(`biz-ttori`)의 과도한 복잡성을 덜어내고, **단일 AI 에이전트(Claude Code / Gemini CLI / Codex CLI)**와 사용자가 가장 효율적으로 협업하고 지식을 세션 간에 지속성(Persistence) 있게 보존하도록 설계된 경량 하네스입니다.
+## 처음 시작하기
 
----
+1. v2 배포본을 쓰기 가능한 폴더에 압축 해제하세요. Python 3.10 이상 또는 Python을 실행할 수 있는 uv가 필요합니다.
+2. Windows에서는 **start.cmd**를 더블클릭하세요. macOS와 Linux에서는 배포 폴더의 터미널에서 `python3 ttori.py`를 실행하세요.
+3. 호칭, 업무, 사용하는 AI, 답변 방식, 일지 작성을 선택하세요. 여러 항목은 `2,3`처럼 입력합니다. Enter는 기본값을 선택합니다.
+4. 배포 폴더 옆에 생긴 **my-ttori**를 AI 도구의 작업 폴더로 여세요. Obsidian을 쓴다면 같은 폴더를 보관함으로 여세요.
 
-## ✨ 핵심 특징 (Key Features)
+첫 대화에서 아래처럼 요청해 보세요.
 
-* **벤더 중립적 SSOT 구조**: `AGENTS.md` 단 하나를 행동 규칙 본문(SSOT)으로 사용하며, `CLAUDE.md`, `GEMINI.md` 등은 1줄 포인터 파일로 연결하여 어떤 AI 도구에서도 동일한 퍼소나와 가이드라인을 로드합니다.
-* **외장 두뇌 (External Brain) 모델**: 소스 코드는 실제 개발 워크스페이스에 그대로 두고, 본 저장소는 오직 기획, 컨텍스트(`context.md`), 의사결정 계약만 보관하여 옵시디언 볼트를 쾌적하게 유지합니다.
-* **G-Brain 지식 그래프 (경량판)**: 옵시디언의 `[[위키링크]]` 기반 연결을 활용하여 문서와 프로젝트 간의 관계를 시각화하고 환각 방지를 위한 안정적 앵커 규칙을 제공합니다.
-* **타입별 구조화 메모리 (`memory/`)**: 단순 메모리가 아닌 `user`, `feedback`, `project`, `reference` 4가지 규격화된 메모리 시스템으로 세션이 끊겨도 1분 안에 현재 상태를 완벽 복원합니다.
-* **스킬 시스템 (`skills/`)**: 두 번 이상 반복되는 유용한 워크플로우나 남의 좋은 노하우를 자산화하여 에이전트의 역량을 지속적으로 스펙업합니다.
-* **Digital Garden / Quartz 4 호환**: 옵시디언 노트를 기반으로 한 개인 블로그 및 디지털 가든 배포 도구(Quartz 4)와 직관적으로 연동됩니다.
+> AGENTS.md와 내 설정을 읽어 줘. 이번 주 목표는 금요일까지 발표 자료 완성이야. 오늘 할 일을 세 가지로 정리하고 다음 대화에서 이어갈 수 있게 저장해 줘.
 
----
+새 대화에서 “어디까지 했지?”라고 물어보세요. 기록이 남았는지는 `memory/context.md`에서 확인할 수 있습니다. 기억과 일지 작성은 AI가 규칙을 읽고 파일을 저장할 때 이뤄집니다. 백그라운드에서 실행되는 프로그램은 없습니다.
 
-## 📁 디렉토리 구조 (Directory Structure)
+## 내게 맞추기
 
-```text
-ttori-lite/
-├── AGENTS.md               # 🌟 행동 규칙 SSOT 본문
-├── CLAUDE.md               # Claude Code 포인터 파일
-├── GEMINI.md               # Gemini CLI / Antigravity 포인터 파일
-├── memory/                 # 🧠 구조화 메모리 (MEMORY.md + 타입별 노트)
-│   ├── MEMORY.md           # 메모리 한 줄 인덱스
-│   ├── context.md          # 1화면 이내의 실시간 세션 상태 스냅샷
-│   └── g-brain-map.md      # 프로젝트 지식 그래프 매핑
-├── daily/                  # 📝 일별 실제 실무 작업일지 (YYMMDD.md)
-├── projects/               # 📁 프로젝트별 컨텍스트 및 외장 코드 포인터
-│   └── _meta/              # 하네스 자체 설계 스펙 문서
-├── skills/                 # 🛠️ 재사용 가능한 에이전트 스킬 템플릿
-└── tools/                  # 🔧 지식 정합성 점검 및 위키링크 닥터 스크립트
+`config/user.md`를 열어 호칭과 답변 방식을 수정하세요. 업무를 추가하려면 해당 가이드 링크를 같은 파일에 추가하세요. 예를 들어 `- [연구](../modules/research.md)`를 한 줄 넣으면 됩니다.
+
+| 업무 | 가이드 | 첫 요청 예시 |
+|---|---|---|
+| 개발 | dev.md | 이 오류의 재현 조건을 찾아 줘 |
+| 기획 | plan.md | 아이디어를 한 장짜리 제안서로 만들어 줘 |
+| 사무 | office.md | 회의 메모에서 담당자와 기한을 뽑아 줘 |
+| 연구 | research.md | 두 실험을 같은 기준으로 비교해 줘 |
+| 개인 | personal.md | 하루 30분씩 공부할 계획을 짜 줘 |
+| AI 협업 | team.md | 다른 AI가 검토할 요청서를 써 줘 |
+
+여섯 가이드는 모두 `modules/`에 들어갑니다. 설정에서 선택한 가이드만 요청에 맞춰 사용합니다. AI 선택은 선호 설정입니다. AI 설치, 로그인, Orca 연동이나 다른 AI에 대한 자동 요청은 포함하지 않습니다.
+
+## 업데이트와 백업
+
+새 v2 배포본에서 **start.cmd**를 다시 열고 업데이트 질문에 Y를 입력하세요. 명령으로는 `python3 ttori.py --update`를 사용합니다. 다른 경로에 설치했다면 같은 경로를 지정하세요.
+
+- 공통 규칙 3개, 기본 업무 가이드 6개, 점검 스크립트 3개만 설치 기록과 비교해 갱신합니다. 누락된 기본 파일은 복원합니다.
+- 공통 파일에 직접 수정한 내용이 있으면 변경 전 중단합니다. 원본을 백업하고 개인 규칙은 `config/user.md` 또는 `skills/`로 옮긴 뒤 충돌한 파일을 기존 배포 버전으로 되돌리세요.
+- 개인 설정, 기억, 프로젝트, 일지, 직접 만든 스킬은 유지됩니다. 숨김 파일 `.ttori.json`은 업데이트용 설치 기록입니다.
+- 개인 폴더는 기본적으로 Git에서 모든 파일을 무시합니다. 암호화나 백업 기능은 없습니다. 개인 폴더를 별도로 백업하고 공유할 때는 배포본만 전달하세요.
+
+**v1 사용자**는 기존 폴더를 백업한 뒤 별도 위치에 v2를 설치하세요. 기존 memory, daily, projects, skills 안의 개인 자료를 새 폴더에 복사하고 기존 규칙 중 필요한 내용만 config/user.md에 옮기세요. 기존 Git 저장소 위에서 업데이트하지 마세요.
+
+## 터미널 사용
+
+배포 폴더에서 다음 중 필요한 명령을 실행하세요. 기본 경로는 배포 폴더의 형제 폴더인 my-ttori입니다. 사용자 지정 경로는 배포 폴더 밖에 두세요.
+
+```sh
+uv run --no-project ttori.py
+uv run --no-project ttori.py "../내 작업" --defaults
+uv run --no-project ttori.py "../내 작업" --update
+uv run --no-project python -m unittest discover -s tests -v
 ```
 
----
+기존 Bash 점검 도구는 개인 폴더에서 `bash tools/gbrain-doctor.sh` 등으로 실행할 수 있습니다. 운영체제에 따라 필요한 명령이 다를 수 있습니다.
 
-## 🚀 시작하기 (Quick Start)
+## 라이선스
 
-### 사전 설치 목록
-* 1. 옵시디언(obsidian) https://obsidian.md/download
-  2. 오르카 IDE(Orca) https://www.onorca.dev/
-
-### 1. 저장소 클론 및 이동
-```bash
-git clone https://github.com/HyaC1107/ttori-lite.git my-brain
-cd my-brain
-```
-
-### 2. 옵시디언(Obsidian) 볼트 연결
-* 옵시디언 앱 실행 $\rightarrow$ **[Open folder as vault]** 클릭 $\rightarrow$ 클론한 `my-brain` 폴더 선택
-
-### 3. AI 에이전트 CLI 실행
-원하시는 AI CLI 툴을 저장소 루트에서 띄우면 자동으로 `AGENTS.md` 규칙이 적용됩니다.
-
-```bash
-# Gemini CLI / Antigravity 사용 시
-agy
-
-# Claude Code 사용 시
-claude
-```
-
----
-
-## ⚙️ 작업 워크플로우 (Workflow)
-
-에이전트는 모든 작업 수행 시 아래 표준 수순을 따릅니다:
-
-$$ \text{PLAN} \longrightarrow \text{CONFIRM} \longrightarrow \text{CODE/WRITE} \longrightarrow \text{SELF-REVIEW} \longrightarrow \text{UPDATE} $$
-
-1. **세션 시작**: `memory/context.md`를 열어 "지금 상태"를 1분 이내에 파악
-2. **작업 수행**: 계획 및 확인을 거쳐 프로젝트/메모리 수정
-3. **세션 종료/갱신**: `memory/context.md` 갱신 및 반복된 노하우는 `skills/`에 아카이빙
-
----
-
-## 📄 라이선스 (License)
-
-MIT License ⓒ [HyaC1107](https://github.com/HyaC1107)
+MIT License © [HyaC1107](https://github.com/HyaC1107)
