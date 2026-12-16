@@ -15,7 +15,7 @@
 
 ```text
 작업 폴더/
-├── ttori-lite-v2/     설치와 업데이트에 쓰는 배포본
+├── ttori-lite-2/      설치와 업데이트에 쓰는 배포본
 └── my-ttori/          매일 AI와 함께 열 개인 폴더
     ├── config/user.md       호칭, 답변 방식, 업무 가이드
     ├── memory/context.md    진행 상황과 다음 할 일
