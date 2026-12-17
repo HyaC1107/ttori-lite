@@ -4,14 +4,22 @@
 
 **[v2 ZIP 다운로드](https://github.com/HyaC1107/ttori-lite/archive/refs/heads/v2.zip)** · [v2 소스 보기](https://github.com/HyaC1107/ttori-lite/tree/v2)
 
+![Windows 설치 순서. ZIP을 풀고 start.cmd를 실행한 뒤 AI에서 my-ttori 폴더 열기](docs/images/quickstart.svg)
+
 ## 처음 시작하기
 
-**준비물**은 Python 3.10 이상 또는 uv와 로컬 폴더를 읽고 쓸 수 있는 AI 도구입니다. AI 도구는 미리 설치하고 로그인해 두세요. Git과 Obsidian은 선택 사항입니다.
+Python 3.10 이상 또는 uv를 준비하세요. 로컬 파일을 읽고 쓸 수 있는 AI 도구도 설치하고 로그인하세요.
 
-1. 위 링크에서 v2 ZIP을 내려받아 압축을 풉니다. 압축을 푼 폴더 안에서 `ttori.py`와 `start.cmd`가 함께 있는 폴더를 찾으세요.
-2. Windows에서는 **start.cmd**를 더블클릭하세요. macOS와 Linux에서는 해당 폴더에서 터미널을 열고 `python3 ttori.py`를 실행하세요. uv를 쓴다면 어느 운영체제에서든 `uv run --no-project ttori.py`로 시작할 수 있습니다.
-3. 호칭, 업무, 사용하는 AI, 답변 방식, 일지 작성을 차례로 입력하세요. 업무와 AI는 복수 선택이 가능합니다. 예를 들어 업무에서 `2,3`을 입력하면 기획과 사무를 함께 사용합니다. Enter를 누르면 대괄호 안의 기본값을 사용합니다.
-4. **설정 완료** 옆에 표시된 경로를 확인하세요. AI 도구의 ‘폴더 열기’에서 **my-ttori**를 선택하세요. Obsidian을 쓴다면 같은 폴더를 보관함으로 여세요.
+1. **ZIP 압축 풀기** — 위 링크에서 내려받은 ZIP을 풀고 `ttori.py`가 있는 폴더를 엽니다.
+2. **설정 시작** — Windows에서는 `start.cmd`를 더블클릭하세요. macOS와 Linux에서는 해당 폴더에서 `python3 ttori.py`를 실행하세요. uv를 쓴다면 `uv run --no-project ttori.py`를 실행하세요.
+3. **질문에 답하기** — Enter를 누르면 대괄호 안의 기본값을 사용합니다. 업무와 AI는 쉼표로 여러 개를 고를 수 있어요.
+
+![설정 예시. 호칭은 하늘님, 업무는 2,3으로 기획과 사무, AI는 1,2로 Codex와 Claude, 답변은 1로 간결하게, 일지는 2로 요청 시 선택](docs/images/setup.svg)
+
+**설정 완료** 옆에 표시된 `my-ttori`를 AI 도구에서 여세요. Obsidian을 쓴다면 같은 폴더를 보관함으로 여세요.
+
+<details>
+<summary>내 설정과 작업 기록이 저장되는 위치</summary>
 
 ```text
 작업 폴더/
@@ -24,6 +32,8 @@
     ├── daily/               날짜별 일지
     └── skills/              반복해서 쓸 작업 절차
 ```
+
+</details>
 
 ## 첫 작업을 저장하고 이어가기
 

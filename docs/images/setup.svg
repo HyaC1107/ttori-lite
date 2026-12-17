@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="422" viewBox="0 0 960 422" font-family="Segoe UI, Malgun Gothic, sans-serif">
+<rect x="0" y="0" width="960" height="422" rx="16" fill="#12283d"/>
+<rect x="0" y="0" width="960" height="55" rx="16" fill="#203f59"/>
+<rect x="0" y="30" width="960" height="25" rx="0" fill="#203f59"/>
+<text x="26" y="36" font-size="20" fill="white" font-weight="600" text-anchor="start">❯_    ttori-lite   /   설정 예시</text>
+<text x="930" y="36" font-size="17" fill="#71f2d1" font-weight="600" text-anchor="end">민트색은 직접 입력한 값</text>
+<text x="30" y="93" font-size="20" fill="#c1d4e5" font-weight="400" text-anchor="start">어떻게 불러드릴까요? [사용자님] > <tspan fill="#71f2d1" font-weight="700"> 하늘님</tspan></text>
+<text x="30" y="136" font-size="20" fill="#fff" font-weight="600" text-anchor="start">주요 업무&#160;&#160;1. 개발&#160;&#160;2. 기획&#160;&#160;3. 사무&#160;&#160;4. 연구&#160;&#160;5. 개인&#160;&#160;6. AI 협업&#160;&#160;7. 기본만</text>
+<text x="30" y="167" font-size="20" fill="#c1d4e5" font-weight="400" text-anchor="start">번호 여러 개는 쉼표로 구분 [7] > <tspan fill="#71f2d1" font-weight="700"> 2,3</tspan></text>
+<text x="30" y="210" font-size="20" fill="#fff" font-weight="600" text-anchor="start">사용할 AI&#160;&#160;1. Codex&#160;&#160;2. Claude&#160;&#160;3. Gemini&#160;&#160;4. 기타</text>
+<text x="30" y="241" font-size="20" fill="#c1d4e5" font-weight="400" text-anchor="start">번호 여러 개는 쉼표로 구분 [1] > <tspan fill="#71f2d1" font-weight="700"> 1,2</tspan></text>
+<text x="30" y="284" font-size="20" fill="#fff" font-weight="600" text-anchor="start">답변 방식&#160;&#160;1. 간결하게&#160;&#160;2. 자세하게&#160;&#160;3. 상황에 맞게</text>
+<text x="30" y="315" font-size="20" fill="#c1d4e5" font-weight="400" text-anchor="start">번호 [3] > <tspan fill="#71f2d1" font-weight="700"> 1</tspan></text>
+<text x="30" y="358" font-size="20" fill="#fff" font-weight="600" text-anchor="start">일지 작성&#160;&#160;1. 작업 완료 시&#160;&#160;2. 요청 시&#160;&#160;3. 사용 안 함</text>
+<text x="30" y="389" font-size="20" fill="#c1d4e5" font-weight="400" text-anchor="start">번호 [2] > <tspan fill="#71f2d1" font-weight="700"> 2</tspan></text>
+</svg>
