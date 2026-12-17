@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" font-family="Segoe UI, Malgun Gothic, sans-serif">
+<rect x="0" y="0" width="960" height="248" rx="18" fill="#eff6f8"/>
+<rect x="16" y="16" width="608" height="216" rx="12" fill="#ffffff"/>
+<rect x="640" y="16" width="304" height="216" rx="12" fill="#fff"/>
+<rect x="128" y="37" width="80" height="55" rx="12" fill="#183950"/>
+<rect x="136" y="45" width="64" height="5" rx="2" fill="#62849a"/>
+<path d="M145 61l10 9-10 9m18 0h14" fill="none" stroke="#66ead4" stroke-width="5" stroke-linecap="round"/>
+<rect x="439" y="36" width="65" height="58" rx="12" fill="#775bbd"/>
+<rect x="449" y="36" width="4" height="58" rx="1" fill="#b6a3ee"/>
+<path d="M464 52h27m-27 11h27m-27 11h15" stroke="white" stroke-width="4" stroke-linecap="round"/>
+<path d="M776 44v42m0-13q34 0 34-22" stroke="#d66536" stroke-width="6" fill="none"/>
+<circle cx="776" cy="43" r="8" stroke="#d66536" stroke-width="5" fill="white"/>
+<circle cx="776" cy="86" r="8" stroke="#d66536" stroke-width="5" fill="white"/>
+<circle cx="810" cy="49" r="8" stroke="#d66536" stroke-width="5" fill="white"/>
+<text x="168" y="126" font-size="24" fill="#17354a" font-weight="700" text-anchor="middle">Orca ADE</text>
+<text x="168" y="155" font-size="17" fill="#37526a" font-weight="600" text-anchor="middle">AI와 작업하기</text>
+<text x="472" y="126" font-size="24" fill="#17354a" font-weight="700" text-anchor="middle">Obsidian</text>
+<text x="472" y="155" font-size="17" fill="#37526a" font-weight="600" text-anchor="middle">기록 읽고 편집하기</text>
+<text x="792" y="126" font-size="24" fill="#17354a" font-weight="700" text-anchor="middle">Git</text>
+<text x="792" y="155" font-size="17" fill="#37526a" font-weight="600" text-anchor="middle">배포본 업데이트하기</text>
+<rect x="32" y="175" width="576" height="44" rx="12" fill="#dbf6ef"/>
+<rect x="656" y="175" width="272" height="44" rx="12" fill="#ffebdb"/>
+<text x="320" y="204" font-size="19" fill="#09645e" font-weight="700" text-anchor="middle">같은 개인 폴더  ·  my-ttori</text>
+<text x="792" y="204" font-size="18" fill="#8a3b1a" font-weight="700" text-anchor="middle">복제한 폴더  ·  ttori-lite</text>
+</svg>

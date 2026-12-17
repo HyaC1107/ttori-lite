@@ -2,7 +2,7 @@
 
 한 번 설정하고 다음 대화에서 하던 일을 이어가세요. 개인 작업 폴더에 설정과 기록이 Markdown 파일로 남습니다. 폴더를 읽고 쓸 수 있는 AI 도구 하나로 시작할 수 있습니다. Obsidian은 선택 사항입니다.
 
-**[v2 ZIP 다운로드](https://github.com/HyaC1107/ttori-lite/archive/refs/heads/v2.zip)** · [v2 소스 보기](https://github.com/HyaC1107/ttori-lite/tree/v2)
+**[v2 ZIP 다운로드](https://github.com/HyaC1107/ttori-lite/archive/refs/heads/v2.zip)** · [v2 소스 보기](https://github.com/HyaC1107/ttori-lite/tree/v2) · [같이 쓰면 좋은 도구](#같이-쓰면-좋은-도구)
 
 ![Windows 설치 순서. ZIP을 풀고 start.cmd를 실행한 뒤 AI에서 my-ttori 폴더 열기](docs/images/quickstart.svg)
 
@@ -61,6 +61,34 @@ Python 3.10 이상 또는 uv를 준비하세요. 로컬 파일을 읽고 쓸 수
 | AI 협업 | team.md | 다른 AI가 검토할 요청서를 써 줘 |
 
 여섯 가이드는 모두 `modules/`에 들어갑니다. 설정에서 선택한 가이드만 요청에 맞춰 사용합니다. AI 선택은 선호 설정입니다. AI 설치, 로그인, Orca 연동이나 다른 AI에 대한 자동 요청은 포함하지 않습니다.
+
+## 같이 쓰면 좋은 도구
+
+세 도구 모두 선택 사항입니다. 기록을 직접 읽고 싶다면 Obsidian부터, 여러 AI와 함께 일하고 싶다면 Orca ADE부터 써 보세요.
+
+![Orca ADE와 Obsidian에서는 같은 개인 폴더 my-ttori를 열고, Git으로 업데이트할 때는 복제한 ttori-lite 폴더를 사용합니다.](docs/images/companions.svg)
+
+### [Orca ADE](https://orca.dev/)에서 AI와 작업하기
+
+Orca는 여러 AI의 대화와 터미널을 한곳에서 관리하는 작업 환경입니다. 설치할 때 만든 **`my-ttori`를 [폴더 작업공간](https://orca.dev/docs/cli/reference)으로 추가**하고, 사용할 AI를 열어 보세요.
+
+> AGENTS.md를 읽고 오늘 회의 메모를 결정 사항과 다음 할 일로 나눠서 일지에 저장해 줘.
+
+다른 AI에게 검토를 맡길 때는 “오늘 일지에서 담당자와 기한이 빠진 항목만 찾아 줘. 파일은 수정하지 마.”라고 요청해 보세요. 한쪽이 작성을 마친 뒤 다른 쪽이 검토하면 같은 파일을 동시에 수정하는 일을 피할 수 있습니다.
+
+### [Obsidian](https://obsidian.md/)에서 기록 읽기
+
+볼트(Vault)는 Obsidian에서 노트를 모아 보는 폴더입니다. [Open folder as vault](https://obsidian.md/help/vault) 옆의 **Open**을 누르고 **`my-ttori`**를 선택하세요. AI와 같은 파일을 열기 때문에 따로 복사할 필요가 없습니다.
+
+- 회의 직후에는 `daily/`에서 오늘 일지를 열어 결정 사항을 확인하세요.
+- 다음 날에는 `memory/context.md`에서 이어서 할 일을 확인하세요.
+- 관련 자료를 연결하려면 일지에 `[[`를 입력하고 목록에서 프로젝트 노트를 고르세요.
+
+### [Git](https://git-scm.com/)으로 새 버전 받기
+
+자주 업데이트한다면 [Git으로 설치하기](#git으로-설치하기)를 따라 v2를 한 번 복제하세요. 이후 **복제한 `ttori-lite` 폴더**에서 [`git pull --ff-only`](https://git-scm.com/docs/git-pull)로 새 버전을 받은 다음 설치 프로그램을 `--update`로 실행하세요.
+
+**개인 기록은 별도로 백업하세요.** 이 과정은 배포본과 공통 파일만 갱신합니다. ZIP으로 설치했다면 아래 ZIP 업데이트 방법을 쓰면 됩니다.
 
 ## 업데이트와 백업
 
