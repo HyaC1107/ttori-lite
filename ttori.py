@@ -39,6 +39,7 @@ def profile(defaults):
 - 호칭은 {name}
 - 사용하는 AI는 {', '.join(agents) or '지정 안 함'}
 - 답변은 {style}
+- 작업 깊이는 자동
 - 일지 작성은 {log}
 
 ## 사용할 업무 가이드

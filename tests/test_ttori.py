@@ -24,8 +24,22 @@ class SetupTest(unittest.TestCase):
             self.assertIn(value, config)
         self.assertEqual(config.count("plan.md"), 1)
         self.assertNotIn("dev.md", config)
+        self.assertIn("작업 깊이는 자동", config)
         for key in ttori.managed():
             self.assertTrue((self.dest / key).is_file())
+
+    def test_update_preserves_depth_and_legacy_profile(self):
+        ttori.install(self.dest, defaults=True)
+        path = self.dest / "config/user.md"
+        initial = path.read_text(encoding="utf-8")
+        self.assertIn("- 작업 깊이는 자동", initial)
+        for depth in ("빠르게", "깊게", None):
+            with self.subTest(depth=depth):
+                line = f"- 작업 깊이는 {depth}\n" if depth else ""
+                custom = initial.replace("- 작업 깊이는 자동\n", line)
+                path.write_bytes(custom.encode())
+                ttori.install(self.dest, update=True)
+                self.assertEqual(path.read_bytes(), custom.encode())
 
     def test_existing_workspace(self):
         self.dest.mkdir()
