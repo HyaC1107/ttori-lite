@@ -1,4 +1,22 @@
-# 🧠 ttori-lite
+# ttori-lite · 내 일을 기억하는 또리
+
+AI와 함께 정한 목표, 결정과 다음 할 일을 내 폴더에 Markdown으로 남겨 다음 대화에서 이어갑니다. 처음 사용한다면 **v2**로 시작하세요.
+
+[**v2 ZIP 다운로드**](https://github.com/HyaC1107/ttori-lite/archive/refs/heads/v2.zip) · [설치 그림과 사용 예시](https://github.com/HyaC1107/ttori-lite/tree/v2#처음-시작하기) · [기존 v2 업데이트](https://github.com/HyaC1107/ttori-lite/tree/v2#업데이트와-백업)
+
+### v2로 시작하기
+
+1. Python 3.10 이상 또는 uv와 파일을 읽고 쓸 수 있는 AI 도구 하나를 준비하세요. Obsidian은 선택 사항입니다.
+2. 위 **v2 ZIP**을 풀고 Windows에서 `start.cmd`를 실행하세요. macOS와 Linux에서는 압축을 푼 폴더에서 `python3 ttori.py`를 실행하세요.
+3. 설정이 끝나면 AI에서 **`my-ttori`** 폴더를 열고 “이번 주 목표를 정리하고 다음 대화에서 이어갈 수 있게 저장해 줘”라고 요청하세요.
+
+v2에서는 업무 가이드 6개를 골라 쓰고 [작업 깊이](https://github.com/HyaC1107/ttori-lite/tree/v2#작업-깊이-고르기)를 조절할 수 있습니다. 기본값은 자동입니다. 일정 정리는 빠르게, 중요한 기획은 대안과 근거까지 깊게 검토하도록 요청해 보세요.
+
+> GitHub 기본 브랜치 `main`은 기존 버전입니다. Git으로 v2를 받으려면 `git clone --branch v2 https://github.com/HyaC1107/ttori-lite.git`을 사용하세요. 기존 사용자는 작업 폴더를 백업하고 별도 위치에 v2를 설치하세요.
+
+---
+
+## 기존 버전 안내 (main)
 
 > **1인 개발자 + 단일 AI 에이전트 + 옵시디언(Obsidian)** 환경을 위한 초경량 지식 관리 & 가동 하네스 (Lightweight AI Agent Harness)
 
